@@ -1,9 +1,9 @@
 ## Привет 👋 Я Лиза
-### [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=Начинающий+веб-разработчик)](https://git.io/typing-svg)
+### [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=Фронтенд-разработчик)](https://git.io/typing-svg)
 
 ## Обо мне
 
-- ✌️ Junior фронтенд разработчик
+- ✌️ Фронтенд-разработчик, около 3 лет коммерческого опыта: React, TypeScript, GraphQL
 - ✔️ Обучалась веб-разработке на Я.Практикуме
 - 📝 В прошлом я работала инженером-конструктором, системным администратором и верстальщиком лендингов
 - 📚 Я решаю задачки на Codewars и LeetCode, чтобы улучшить свои алгоритмические навыки и узнать больше о структурах данных.
@@ -21,6 +21,7 @@
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 
 [![codewars](https://www.codewars.com/users/Gasay%20Liza/badges/large)](https://www.codewars.com/users/Gasay%20Liza) 
 
